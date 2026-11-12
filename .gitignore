@@ -1,0 +1,43 @@
+
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Credentials and certificates
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Cloud credentials
+service-account*.json
+firebase-adminsdk*.json
+
+# Next.js (future admin dashboard)
+.next/
+.vercel/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+.vscode/*
+!.vscode/extensions.json
